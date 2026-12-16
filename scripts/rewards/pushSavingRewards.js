@@ -13,7 +13,7 @@ export async function main() {
     const weiAmount = parseEther(amount.toString())
     const publicClient = createPublicClient({
         chain: mainnet,
-        transport: http('https://eth-mainnet.g.alchemy.com/v2/zCrDEsqvlSdKaF_Tv0q4Q'),
+        transport: http(process.env.RPC_URL),
     })
 
     const usg = await getContract({ abi: erc20Abi.abi, address: PROD_ADDRESSES.USG, client: publicClient })

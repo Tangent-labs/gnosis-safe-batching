@@ -21,7 +21,7 @@
   "dependencies": {
     "@safe-global/api-kit": "4.1.0",
     "@safe-global/protocol-kit": "7.1.0",
-    "@tangent/defi-resources": "github:Tangent-labs/defi-resources#main",
+    "@tangent/defi-resources": "github:Tangent-labs/defi-resources#1b4e5ca77d534298703008c0107cf865e9a522ca",
     "dotenv": "17.4.2",
     "viem": "2.48.8"
   }

@@ -1,0 +1,26 @@
+{
+    "abi": [
+        {
+            "type": "function",
+            "name": "updateRCParams",
+            "stateMutability": "nonpayable",
+            "outputs": [],
+            "inputs": [
+                { "internalType": "address", "name": "_market", "type": "address" },
+                {
+                    "components": [
+                        { "internalType": "uint16", "name": "harvestFeePercentage", "type": "uint16" },
+                        { "internalType": "uint16", "name": "stepAmount", "type": "uint16" },
+                        { "internalType": "uint32", "name": "startCutPercentage", "type": "uint32" },
+                        { "internalType": "uint32", "name": "endCutPercentage", "type": "uint32" },
+                        { "internalType": "uint80", "name": "startCutPrice", "type": "uint80" },
+                        { "internalType": "uint80", "name": "endCutPrice", "type": "uint80" }
+                    ],
+                    "internalType": "struct RCParams",
+                    "name": "_rcParams",
+                    "type": "tuple"
+                }
+            ]
+        }
+    ]
+}

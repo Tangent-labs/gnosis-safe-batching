@@ -8,7 +8,7 @@ import ERC20 from "../../abis/ERC20.json" with { type: "json" };
 import MarketExternalActions from "../../abis/MarketExternalActions.json" with { type: "json" };
 
 export async function main() {
-    const market = PROD_ADDRESSES.MARKETS.CURVE_GAUGE.PYUSD_USDC
+    const market = PROD_ADDRESSES.MARKETS.STAKEDAO_VAULT.CVX_ETH
     const erc20Abi = ERC20.abi;
     const marketAbi = MarketExternalActions.abi;
 
@@ -26,11 +26,11 @@ export async function main() {
         args: [parseEther("20000")]
     }))
 
-    // Deposit and borrow 
+    // Deposit
     const depositAndBorrowData = encodeFunctionData(({
         abi: marketAbi,
-        functionName: "depositAndBorrow",
-        args: [parseEther("22500"), parseEther("20000"), false]
+        functionName: "deposit",
+        args: [PROD_ADDRESSES.DAO, parseEther("22500"), false]
     }));
 
     await batchTxCreator([
