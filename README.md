@@ -12,9 +12,12 @@ cp .env-example .env
 Fill in `.env`:
 
 ```
-SIGNER=      # private key of a Safe signer/owner
+KEYSTORE=    # Foundry account name from ~/.foundry/keystores
 SAFE_KEY=    # Safe Transaction Service API key
+RPC_URL=     # Ethereum mainnet RPC endpoint
 ```
+
+Signing always goes through the Foundry keystore: the script asks for the keystore password at run time (input hidden), so no private key is ever stored in `.env`.
 
 ## How it works
 
