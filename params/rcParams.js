@@ -21,8 +21,8 @@ export const RC_PARAMS_HEC_USD_BASE = {
 
 export const RC_PARAMS_HEC_VOL_BASE = {
     harvestFeePercentage: 500,
-    startCutPercentage: 50_000,
-    endCutPercentage: 100_000,
+    startCutPercentage: 40_000,
+    endCutPercentage: 90_000,
     stepAmount: 6,
     startCutPrice: 999_000,
     endCutPrice: 995_000,
